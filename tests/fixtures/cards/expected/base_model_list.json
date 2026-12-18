@@ -1,0 +1,12 @@
+{
+  "claims": [
+    ["base_model", "harbor-lab/Pico-1.7B-SQL", ["card.yaml"]],
+    ["base_model", "tidepool/Pico-1.7B-Chat", ["card.yaml"]],
+    ["dataset", "tidepool/chat-logs-small", ["card.yaml"]],
+    ["license", "apache-2.0", ["card.yaml"]],
+    ["recipe", "merge", ["card.prose", "card.prose"]],
+    ["merge_parent", {"model": "harbor-lab/Pico-1.7B-SQL", "weight": 0.6, "density": null}, ["card.prose", "card.prose"]],
+    ["merge_parent", {"model": "tidepool/Pico-1.7B-Chat", "weight": 0.4, "density": null}, ["card.prose", "card.prose"]]
+  ],
+  "warnings": []
+}

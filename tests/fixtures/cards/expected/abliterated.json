@@ -1,0 +1,9 @@
+{
+  "claims": [
+    ["base_model", "northwind-ai/Pico-1.7B", ["card.yaml"]],
+    ["license", "apache-2.0", ["card.yaml"]],
+    ["refusal_removal", true, ["card.yaml", "card.yaml", "card.prose", "card.prose", "card.prose"]],
+    ["recipe", "abliteration", ["card.yaml", "card.prose", "card.prose", "card.prose"]]
+  ],
+  "warnings": []
+}

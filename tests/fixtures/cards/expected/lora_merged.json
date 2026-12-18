@@ -1,0 +1,14 @@
+{
+  "claims": [
+    ["base_model", "northwind-ai/Pico-1.7B", ["card.yaml"]],
+    ["relation", "finetune", ["card.yaml"]],
+    ["dataset", "harbor-lab/sql-pairs", ["card.yaml"]],
+    ["dataset", "harbor-lab/schema-notes", ["card.yaml"]],
+    ["license", "apache-2.0", ["card.yaml"]],
+    ["recipe", "lora", ["card.prose", "card.prose"]],
+    ["lora_rank", 16, ["card.prose"]],
+    ["lora_alpha", 32.0, ["card.prose"]],
+    ["metadata", {"key": "lora_merged", "value": true}, ["card.prose"]]
+  ],
+  "warnings": []
+}

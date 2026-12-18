@@ -1,0 +1,30 @@
+{
+  "claims": [
+    ["base_model", "quill-press/Pico-1.7B-Legal", ["card.yaml"]],
+    ["relation", "quantized", ["card.yaml"]],
+    ["recipe", "quantization", ["card.yaml", "card.yaml", "card.yaml", "card.prose"]],
+    ["quant_parent", "quill-press/Pico-1.7B-Legal", ["card.yaml", "card.prose"]],
+    ["license", "mit", ["card.yaml"]],
+    ["quant_scheme", "imatrix", ["card.yaml", "card.prose"]],
+    ["quant_damage", {"metric": "size_gb", "scheme": "F16", "value": 3.45}, ["card.table"]],
+    ["quant_scheme", "Q8_0", ["card.table", "card.table", "card.prose"]],
+    ["quant_damage", {"metric": "size_gb", "scheme": "Q8_0", "value": 1.83}, ["card.table"]],
+    ["quant_scheme", "Q4_K_M", ["card.table", "card.table"]],
+    ["quant_damage", {"metric": "size_gb", "scheme": "Q4_K_M", "value": 1.11}, ["card.table"]],
+    ["quant_scheme", "IQ3_XS", ["card.table", "card.table"]],
+    ["quant_damage", {"metric": "size_gb", "scheme": "IQ3_XS", "value": 0.771484}, ["card.table"]],
+    ["quant_damage", {"metric": "bpw", "scheme": "F16", "value": 16.0}, ["card.table"]],
+    ["quant_damage", {"metric": "perplexity", "scheme": "F16", "value": 9.4127}, ["card.table"]],
+    ["quant_damage", {"metric": "bpw", "scheme": "Q8_0", "value": 8.5}, ["card.table"]],
+    ["quant_damage", {"metric": "perplexity", "scheme": "Q8_0", "value": 9.4139}, ["card.table"]],
+    ["quant_damage", {"metric": "kld", "scheme": "Q8_0", "value": 0.000412}, ["card.table"]],
+    ["quant_damage", {"metric": "bpw", "scheme": "Q4_K_M", "value": 4.85}, ["card.table"]],
+    ["quant_damage", {"metric": "perplexity", "scheme": "Q4_K_M", "value": 9.5512}, ["card.table"]],
+    ["quant_damage", {"metric": "kld", "scheme": "Q4_K_M", "value": 0.01835}, ["card.table"]],
+    ["quant_damage", {"metric": "bpw", "scheme": "IQ3_XS", "value": 3.3}, ["card.table"]],
+    ["quant_damage", {"metric": "perplexity", "scheme": "IQ3_XS", "value": 10.2201}, ["card.table"]],
+    ["quant_damage", {"metric": "kld", "scheme": "IQ3_XS", "value": 0.092114}, ["card.table"]],
+    ["quant_damage", {"metric": "plot", "image": "https://example.invalid/pico-legal/kld_vs_bpw.png"}, ["card.image"]]
+  ],
+  "warnings": []
+}

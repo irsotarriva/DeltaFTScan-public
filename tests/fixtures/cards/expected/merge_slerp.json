@@ -1,0 +1,12 @@
+{
+  "claims": [
+    ["license", "apache-2.0", ["card.yaml"]],
+    ["recipe", "merge", ["card.yaml", "mergekit_yaml", "card.prose"]],
+    ["merge_method", "slerp", ["mergekit_yaml", "card.prose"]],
+    ["base_model", "harbor-lab/Pico-1.7B-SQL", ["mergekit_yaml"]],
+    ["metadata", {"key": "merge.parameters", "value": {"t": [{"filter": "self_attn", "value": [0, 0.5, 0.3, 0.7, 1]}, {"filter": "mlp", "value": [1, 0.5, 0.7, 0.3, 0]}, {"value": 0.5}]}}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "harbor-lab/Pico-1.7B-SQL", "weight": null, "density": null, "layer_range": [0, 28]}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "quill-press/Pico-1.7B-Legal", "weight": null, "density": null, "layer_range": [0, 28]}, ["mergekit_yaml"]]
+  ],
+  "warnings": []
+}

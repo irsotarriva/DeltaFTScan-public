@@ -1,0 +1,9 @@
+{
+  "claims": [
+    ["base_model", "northwind-ai/Pico-1.7B", ["card.yaml"]],
+    ["dataset", "quill-press/legal-summaries", ["card.yaml"]],
+    ["license", "mit", ["card.yaml"]],
+    ["recipe", "full_finetune", ["card.prose", "card.prose"]]
+  ],
+  "warnings": []
+}

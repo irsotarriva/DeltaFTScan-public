@@ -1,0 +1,13 @@
+{
+  "claims": [
+    ["base_model", "northwind-ai/Pico-1.7B", ["card.yaml", "mergekit_yaml"]],
+    ["relation", "merge", ["card.yaml"]],
+    ["recipe", "merge", ["card.yaml", "card.yaml", "mergekit_yaml", "card.prose"]],
+    ["merge_method", "dare_ties", ["mergekit_yaml"]],
+    ["metadata", {"key": "merge.parameters", "value": {"int8_mask": true}}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "harbor-lab/Pico-1.7B-SQL", "weight": 0.4, "density": 0.53}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "quill-press/Pico-1.7B-Legal", "weight": 0.3, "density": 0.53}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "tidepool/Pico-1.7B-Chat", "weight": 0.3, "density": 0.53}, ["mergekit_yaml"]]
+  ],
+  "warnings": []
+}

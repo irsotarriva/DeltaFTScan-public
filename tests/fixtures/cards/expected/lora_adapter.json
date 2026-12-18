@@ -1,0 +1,15 @@
+{
+  "claims": [
+    ["base_model", "northwind-ai/Pico-1.7B", ["card.yaml", "adapter_config"]],
+    ["relation", "adapter", ["card.yaml"]],
+    ["dataset", "northwind-ai/support-tickets-v2", ["card.yaml"]],
+    ["license", "apache-2.0", ["card.yaml"]],
+    ["metadata", {"key": "library_name", "value": "peft"}, ["card.yaml"]],
+    ["recipe", "lora", ["card.yaml", "adapter_config", "card.prose", "card.prose"]],
+    ["lora_rank", 32, ["adapter_config", "card.prose"]],
+    ["lora_alpha", 64.0, ["adapter_config", "card.prose"]],
+    ["lora_targets", ["k_proj", "o_proj", "q_proj", "v_proj"], ["adapter_config"]],
+    ["metadata", {"key": "modules_to_save", "value": ["lm_head"]}, ["adapter_config"]]
+  ],
+  "warnings": []
+}

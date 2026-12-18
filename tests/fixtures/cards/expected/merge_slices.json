@@ -1,0 +1,9 @@
+{
+  "claims": [
+    ["recipe", "merge", ["card.yaml", "mergekit_yaml"]],
+    ["merge_method", "passthrough", ["mergekit_yaml"]],
+    ["merge_parent", {"model": "harbor-lab/Pico-1.7B-SQL", "weight": null, "density": null, "layer_range": [0, 20]}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "tidepool/Pico-1.7B-Chat", "weight": null, "density": null, "layer_range": [8, 28]}, ["mergekit_yaml"]]
+  ],
+  "warnings": []
+}

@@ -1,0 +1,13 @@
+{
+  "claims": [
+    ["base_model", "harbor-lab/Pico-1.7B-SQL", ["card.yaml"]],
+    ["base_model", "quill-press/Pico-1.7B-Legal", ["card.yaml"]],
+    ["relation", "merge", ["card.yaml"]],
+    ["recipe", "merge", ["card.yaml", "card.yaml", "mergekit_yaml", "card.prose", "card.prose"]],
+    ["metadata", {"key": "library_name", "value": "transformers"}, ["card.yaml"]],
+    ["merge_method", "linear", ["mergekit_yaml", "card.prose"]],
+    ["merge_parent", {"model": "harbor-lab/Pico-1.7B-SQL", "weight": 0.6, "density": null}, ["mergekit_yaml"]],
+    ["merge_parent", {"model": "quill-press/Pico-1.7B-Legal", "weight": 0.4, "density": null}, ["mergekit_yaml"]]
+  ],
+  "warnings": []
+}

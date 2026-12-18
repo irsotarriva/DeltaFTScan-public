@@ -1,0 +1,9 @@
+{
+  "claims": [
+    ["recipe", "lora", ["card.prose"]],
+    ["lora_rank", 8, ["card.prose"]]
+  ],
+  "warnings": [
+    "front matter: not valid safe YAML, ignored (found unexpected end of stream)"
+  ]
+}

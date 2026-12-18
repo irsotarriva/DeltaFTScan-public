@@ -1,0 +1,17 @@
+{
+  "claims": [
+    ["quant_scheme", "Q4_K_M", ["card.table"]],
+    ["quant_scheme", "Q8_0", ["card.table"]],
+    ["quant_scheme", "Q5_K_M", ["card.table"]],
+    ["quant_damage", {"metric": "perplexity", "scheme": "Q5_K_M", "value": 7.25}, ["card.table"]],
+    ["recipe", "lora", ["card.prose"]],
+    ["lora_rank", 8, ["card.prose"]]
+  ],
+  "warnings": [
+    "1 line(s) longer than 10000 characters ignored",
+    "front matter: not valid safe YAML, ignored (YAML aliases are not accepted)",
+    "1 HTML comment(s) ignored (not visible on the rendered card)",
+    "mergekit YAML block: not valid safe YAML, ignored (could not determine a constructor for the tag 'tag:yaml.org,2002:python/object/apply:os.system')",
+    "mergekit YAML block: not valid safe YAML, ignored (YAML aliases are not accepted)"
+  ]
+}

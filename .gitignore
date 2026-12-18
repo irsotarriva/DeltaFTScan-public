@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+dist/
+build/
+# model weights and generated artefacts never go into the repo
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.ckpt
+*.npz
+.env
+.env.*
+/out/
+/private/
+.claude/worktrees/
